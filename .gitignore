@@ -1,0 +1,8 @@
+.locked
+*.tmp
+*.bak
+*backup*
+draft_agency_config.json
+draft_virtual_store.json
+key_value.json
+root_meta_info.json
